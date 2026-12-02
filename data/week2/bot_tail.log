@@ -1,134 +1,3 @@
-2026-12-02 13:08:07 INFO REASON [breakdown] Not betting: Broke below $1,666.03 but price bounced back to $1,666.16.
-2026-12-02 13:08:27 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
-2026-12-02 13:08:29 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 92s left now.
-2026-12-02 13:08:29 INFO HEARTBEAT pid=2342 cycles=4845 spot=1666.3899999999999 open_bets=2 fills=11 spot_ok=4845 spot_fail=0 errors=0
-2026-12-02 13:08:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 90s left now.
-2026-12-02 13:08:31 INFO REASON [late_lead] Not betting: Nobody is selling Down right now.
-2026-12-02 13:08:33 INFO REASON [late_lead] Not betting: Down costs 99c, outside this variant's 0.05-0.95 price range.
-2026-12-02 13:08:49 INFO PAPER FILL [late_lead] 5m W003900 Down $4.70 = 5.00 sh @ 0.94 (fee $0.003) 72s left
-2026-12-02 13:08:49 INFO REASON [late_lead] Buying $4.70 of Down: I put Down at 100%, price+fee is 94.1c, edge 5.7c. (rounded $3.00 up to $4.70 for the 5-share minimum)
-2026-12-02 13:08:59 INFO REASON [maker_control] Not betting: Cancelled resting Down bid at 91c: model now 88%, edge -2.6c (need 0c).
-2026-12-02 13:09:01 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 60s left.
-2026-12-02 13:09:31 INFO HEARTBEAT pid=2342 cycles=4876 spot=1668.5774999999999 open_bets=3 fills=12 spot_ok=4876 spot_fail=0 errors=0
-2026-12-02 13:10:01 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
-2026-12-02 13:10:01 INFO TREND 5m window=1796245800 spot=1668.3600 ptb=1668.3601 60m -0.39% (z -1.1), 15m -0.39% (z -2.1), structure down (HH1 HL1 LH2 LL2), 5m -0.05%, spike 1.0x (2up/3dn of last 5 candles), vol up/down 0.88x, chop-eff 0.17, ann vol 35%, range 1664.73-1676.26 breakout vol up 0.0x / down 0.0x
-2026-12-02 13:10:01 INFO REASON [sum_arb_5m] Not betting: Up 62.0c + Down 39.0c + fees = 104.31c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 13:10:08 INFO RESOLVED [auto_pick] W003899 Down outcome=Down WON pnl=$+0.61 variant_total=$-53.81
-2026-12-02 13:10:08 INFO RESOLVED [late_lead] W003900 Down outcome=Down WON pnl=$+0.30 variant_total=$-11.07
-2026-12-02 13:10:30 INFO REASON [trend_volume_15m] Not betting: Only bets with 270-720s left; 270s left now.
-2026-12-02 13:10:33 INFO HEARTBEAT pid=2342 cycles=4907 spot=1668.79 open_bets=1 fills=12 spot_ok=4907 spot_fail=0 errors=0
-2026-12-02 13:11:01 INFO REASON [control] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 13:00 PT hour net $-8.42.
-2026-12-02 13:11:01 INFO REASON [model_lead] Not betting: Up at 72c: my estimate 71% beats price+fee by only -2.8c (need 4c).
-2026-12-02 13:11:01 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,664.73-$1,676.26); no breakout.
-2026-12-02 13:11:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (240s left). Cash $12.00.
-2026-12-02 13:11:01 INFO AUTO_PICK CHECK scope=6h leader=control | net P&L/bets: control +17.19/9, breakdown +0.00/0, model_lead -6.52/6
-2026-12-02 13:11:01 INFO REASON [auto_pick] Not betting: Current pick control (6h +17.19) isn't betting this round; sitting out: #1 control not betting (edge_small).
-2026-12-02 13:11:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
-2026-12-02 13:11:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Up 5.00 sh at 66c (model 70%, best ask 72c, edge 3.6c, no fee). Fills only if takers sell below 66c.
-2026-12-02 13:11:03 INFO REASON [maker_control] Not betting: Resting Up bid for 5.00 sh at 66c (0.00 sh traded through so far); model 70%.
-2026-12-02 13:11:05 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.73 past the price to beat our way (Up); need at least $0.75 (0.045% of price).
-2026-12-02 13:11:35 INFO HEARTBEAT pid=2342 cycles=4938 spot=1669.135 open_bets=1 fills=12 spot_ok=4938 spot_fail=0 errors=0
-2026-12-02 13:11:49 INFO REASON [max_profit] Not betting: Kelly wanted 12% of $12.00, which is too small for a 5-share bet at 60c under the 25% / floor caps.
-2026-12-02 13:11:49 INFO PAPER FILL [auto_pick] 5m W003901 Up $3.00 = 5.00 sh @ 0.60 (fee $0.084) 192s left
-2026-12-02 13:11:49 INFO REASON [auto_pick] Following the pick control (6h net $+17.19 on 9 settled bets): it would buy Up -- Buying $4.86 of Up: I put Up at 71%, price+fee is 61.7c, edge 9.3c. auto_pick size $3.00+$0.08 fee (flat $3 target incl. fee). (rounded $3.00 up to $3.00 for the 5-share minimum)
-2026-12-02 13:11:51 INFO REASON [maker_control] Not betting: Cancelled resting Up bid at 66c: model now 66%, edge -0.4c (need 0c).
-2026-12-02 13:12:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 180s left now.
-2026-12-02 13:12:19 INFO REASON [maker_control] Not betting: Already placed 3 orders this window.
-2026-12-02 13:12:35 INFO HEARTBEAT pid=2342 cycles=4968 spot=1667.9775 open_bets=2 fills=13 spot_ok=4968 spot_fail=0 errors=0
-2026-12-02 13:13:24 INFO REASON [sum_arb_15m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
-2026-12-02 13:13:29 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
-2026-12-02 13:13:29 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 92s left now.
-2026-12-02 13:13:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 90s left now.
-2026-12-02 13:13:31 INFO REASON [late_lead] Not betting: Nobody is selling Down right now.
-2026-12-02 13:13:37 INFO HEARTBEAT pid=2342 cycles=4999 spot=1666.04 open_bets=2 fills=13 spot_ok=4999 spot_fail=0 errors=0
-2026-12-02 13:13:45 INFO REASON [late_lead] Not betting: Down costs 99c, outside this variant's 0.05-0.95 price range.
-2026-12-02 13:14:01 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 60s left.
-2026-12-02 13:14:37 INFO HEARTBEAT pid=2342 cycles=5029 spot=1666.0 open_bets=2 fills=13 spot_ok=5029 spot_fail=0 errors=0
-2026-12-02 13:14:59 INFO REASON [hourly_ride_down] Not betting: Only bets with 1800-2700s left; 2702s left now.
-2026-12-02 13:15:00 INFO REASON [most 15m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 180 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
-2026-12-02 13:15:00 INFO TREND 15m window=1796246100 spot=1666.3750 ptb=1666.1143 3h +0.08% (z +0.1), 15m -0.26% (z -1.3), structure up (HH2 HL2 LH1 LL1), 5m -0.03%, spike 0.5x (2up/3dn of last 5 candles), vol up/down 0.74x, chop-eff 0.01, ann vol 36%, range 1664.73-1676.26 breakout vol up 0.0x / down 0.0x
-2026-12-02 13:15:00 INFO REASON [price_lag_15m] Not betting: Down at 42c: model 46% minus price+fee leaves 2.7c (need 5c after the fee and a safety buffer).
-2026-12-02 13:15:00 INFO REASON [sum_arb_15m] Not betting: Up 60.0c + Down 42.0c + fees = 105.39c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 13:15:01 INFO REASON [hourly_ride_down] Not betting: Broader trend filter: the 4h move is +0.24%, not down.
-2026-12-02 13:15:01 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
-2026-12-02 13:15:01 INFO TREND 5m window=1796246100 spot=1666.3750 ptb=1666.1143 60m -0.52% (z -1.4), 15m -0.26% (z -1.4), structure down (HH0 HL1 LH3 LL2), 5m -0.03%, spike 0.5x (2up/3dn of last 5 candles), vol up/down 0.82x, chop-eff 0.22, ann vol 34%, range 1664.73-1676.26 breakout vol up 0.0x / down 0.0x
-2026-12-02 13:15:01 INFO REASON [sum_arb_5m] Not betting: Up 66.0c + Down 36.0c + fees = 105.18c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 13:15:09 INFO REASON [price_lag_15m] Not betting: Down is 5.2c cheap vs the model (44% vs 37c + fee), but spot has only moved $0.185 in the last 8s (need a $0.500 jump the same way as this bet). Logged as a stale edge, not a trade.
-2026-12-02 13:15:12 INFO RESOLVED [price_lag_15m] W003898 Down outcome=Down WON pnl=$+1.02 variant_total=$-64.80
-2026-12-02 13:15:39 INFO HEARTBEAT pid=2342 cycles=5060 spot=1666.5949999999998 open_bets=1 fills=13 spot_ok=5060 spot_fail=0 errors=0
-2026-12-02 13:16:01 INFO REASON [control] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 13:00 PT hour net $-8.42.
-2026-12-02 13:16:01 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.60 past the price to beat our way (Up); need at least $0.75 (0.045% of price).
-2026-12-02 13:16:01 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,664.73-$1,676.26); no breakout.
-2026-12-02 13:16:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (239s left). Cash $12.00.
-2026-12-02 13:16:01 INFO AUTO_PICK CHECK scope=6h leader=control | net P&L/bets: control +15.93/8, breakdown +0.00/0, model_lead -6.52/6
-2026-12-02 13:16:01 INFO REASON [auto_pick] Not betting: Current pick control (6h +15.93) isn't betting this round; sitting out: #1 control not betting (edge_small).
-2026-12-02 13:16:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
-2026-12-02 13:16:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Up 5.00 sh at 63c (model 66%, best ask 71c, edge 3.1c, no fee). Fills only if takers sell below 63c.
-2026-12-02 13:16:03 INFO REASON [maker_control] Not betting: Resting Up bid for 5.00 sh at 63c (0.00 sh traded through so far); model 66%.
-2026-12-02 13:16:16 INFO RESOLVED [auto_pick] W003901 Up outcome=Down LOST pnl=$-3.08 variant_total=$-56.90
-2026-12-02 13:16:17 INFO REASON [maker_control] Not betting: Cancelled resting Up bid at 63c: model now 62%, edge -1.3c (need 0c).
-2026-12-02 13:16:39 INFO HEARTBEAT pid=2342 cycles=5090 spot=1666.73 open_bets=0 fills=13 spot_ok=5090 spot_fail=0 errors=0
-2026-12-02 13:17:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 179s left now.
-2026-12-02 13:17:37 INFO REASON [max_profit] Not betting: Kelly wanted 9% of $12.00, which is too small for a 5-share bet at 62c under the 25% / floor caps.
-2026-12-02 13:17:37 INFO PAPER FILL [auto_pick] 5m W003902 Up $3.10 = 5.00 sh @ 0.62 (fee $0.082) 143s left
-2026-12-02 13:17:37 INFO REASON [auto_pick] Following the pick control (6h net $+15.93 on 8 settled bets): it would buy Up -- Buying $4.00 of Up: I put Up at 70%, price+fee is 63.6c, edge 6.5c. auto_pick size $3.10+$0.08 fee (flat $3 target incl. fee). (rounded $3.00 up to $3.10 for the 5-share minimum)
-2026-12-02 13:17:39 INFO HEARTBEAT pid=2342 cycles=5120 spot=1666.69 open_bets=1 fills=14 spot_ok=5120 spot_fail=0 errors=0
-2026-12-02 13:17:55 INFO REASON [maker_control] Not betting: Already placed 3 orders this window.
-2026-12-02 13:18:01 INFO REASON [trend_volume_15m] Not betting: Choppy: price went back and forth (straightness 0.00, need 0.15).
-2026-12-02 13:18:01 INFO REASON [breakdown] Not betting: Broke below the 30-min low $1,664.73 but volume only 1.1x normal (need 2.0x).
-2026-12-02 13:18:29 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 91s left now.
-2026-12-02 13:18:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 89s left now.
-2026-12-02 13:18:31 INFO PAPER FILL [late_lead] 5m W003903 Down $4.98 = 7.02 sh @ 0.71 (fee $0.014) 89s left
-2026-12-02 13:18:31 INFO REASON [late_lead] Buying $4.98 of Down: I put Down at 84%, price+fee is 71.2c, edge 12.3c.
-2026-12-02 13:18:41 INFO HEARTBEAT pid=2342 cycles=5151 spot=1665.45 open_bets=2 fills=15 spot_ok=5151 spot_fail=0 errors=0
-2026-12-02 13:19:01 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 59s left.
-2026-12-02 13:19:25 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
-2026-12-02 13:19:41 INFO HEARTBEAT pid=2342 cycles=5181 spot=1665.3049999999998 open_bets=2 fills=15 spot_ok=5181 spot_fail=0 errors=0
-2026-12-02 13:20:01 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
-2026-12-02 13:20:01 INFO TREND 5m window=1796246400 spot=1665.1500 ptb=1665.3114 60m -0.63% (z -1.7), 15m -0.18% (z -1.0), structure down (HH1 HL1 LH2 LL2), 5m -0.10%, spike 0.6x (4up/1dn of last 5 candles), vol up/down 0.69x, chop-eff 0.27, ann vol 35%, range 1664.73-1676.26 breakout vol up 0.0x / down 1.2x
-2026-12-02 13:20:01 INFO REASON [sum_arb_5m] Not betting: Up 60.0c + Down 41.0c + fees = 104.37c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 13:20:16 INFO RESOLVED [auto_pick] W003902 Up outcome=Down LOST pnl=$-3.18 variant_total=$-60.08
-2026-12-02 13:20:16 INFO RESOLVED [late_lead] W003903 Down outcome=Down WON pnl=$+2.02 variant_total=$-9.05
-2026-12-02 13:20:41 INFO HEARTBEAT pid=2342 cycles=5211 spot=1665.77 open_bets=0 fills=15 spot_ok=5211 spot_fail=0 errors=0
-2026-12-02 13:21:01 INFO REASON [control] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 13:00 PT hour net $-8.42.
-2026-12-02 13:21:01 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.40 past the price to beat our way (Up); need at least $0.75 (0.045% of price).
-2026-12-02 13:21:01 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,664.65-$1,676.26); no breakout.
-2026-12-02 13:21:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (239s left). Cash $12.00.
-2026-12-02 13:21:01 INFO AUTO_PICK CHECK scope=6h leader=control | net P&L/bets: control +12.51/7, breakdown +0.00/0, model_lead -6.52/6
-2026-12-02 13:21:01 INFO REASON [auto_pick] Not betting: Current pick control (6h +12.51) isn't betting this round; sitting out: #1 control not betting (edge_small).
-2026-12-02 13:21:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
-2026-12-02 13:21:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Up 5.00 sh at 57c (model 61%, best ask 62c, edge 3.7c, no fee). Fills only if takers sell below 57c.
-2026-12-02 13:21:04 INFO REASON [maker_control] Not betting: Resting Up bid for 5.00 sh at 57c (0.00 sh traded through so far); model 65%.
-2026-12-02 13:21:13 INFO REASON [model_lead] Not betting: Up at 74c: my estimate 74% beats price+fee by only -1.5c (need 4c).
-2026-12-02 13:21:39 INFO REASON [max_profit] Not betting: Kelly wanted 13% of $12.00, which is too small for a 5-share bet at 64c under the 25% / floor caps.
-2026-12-02 13:21:39 INFO PAPER FILL [auto_pick] 5m W003904 Up $3.20 = 5.00 sh @ 0.64 (fee $0.081) 201s left
-2026-12-02 13:21:39 INFO REASON [auto_pick] Following the pick control (6h net $+12.51 on 7 settled bets): it would buy Up -- Buying $4.88 of Up: I put Up at 75%, price+fee is 65.6c, edge 8.9c. auto_pick size $3.20+$0.08 fee (flat $3 target incl. fee). (rounded $3.00 up to $3.20 for the 5-share minimum)
-2026-12-02 13:21:43 INFO HEARTBEAT pid=2342 cycles=5242 spot=1665.9450000000002 open_bets=1 fills=16 spot_ok=5242 spot_fail=0 errors=0
-2026-12-02 13:22:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 179s left now.
-2026-12-02 13:22:43 INFO HEARTBEAT pid=2342 cycles=5272 spot=1666.09 open_bets=1 fills=16 spot_ok=5272 spot_fail=0 errors=0
-2026-12-02 13:23:29 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 91s left now.
-2026-12-02 13:23:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 89s left now.
-2026-12-02 13:23:31 INFO REASON [late_lead] Not betting: Up costs 97c, outside this variant's 0.05-0.95 price range.
-2026-12-02 13:23:33 INFO REASON [late_lead] Not betting: Up at 94c: my estimate 94% beats price+fee by only -0.4c (need 3c).
-2026-12-02 13:23:46 INFO HEARTBEAT pid=2342 cycles=5303 spot=1666.1775 open_bets=1 fills=16 spot_ok=5303 spot_fail=0 errors=0
-2026-12-02 13:24:03 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
-2026-12-02 13:24:03 INFO REASON [late_lead] Not betting: Nobody is selling Up right now.
-2026-12-02 13:24:17 INFO REASON [late_lead] Not betting: Lead gate: ETH is $+0.66 past the price to beat our way (Up); need at least $0.75 (0.045% of price).
-2026-12-02 13:24:31 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 29s left.
-2026-12-02 13:24:47 INFO HEARTBEAT pid=2342 cycles=5334 spot=1665.84 open_bets=1 fills=16 spot_ok=5334 spot_fail=0 errors=0
-2026-12-02 13:25:01 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
-2026-12-02 13:25:01 INFO TREND 5m window=1796246700 spot=1665.9800 ptb=1665.9813 60m -0.54% (z -1.5), 15m -0.09% (z -0.5), structure down (HH0 HL0 LH3 LL3), 5m +0.04%, spike 0.3x (3up/2dn of last 5 candles), vol up/down 0.67x, chop-eff 0.24, ann vol 35%, range 1664.28-1675.44 breakout vol up 0.0x / down 0.0x
-2026-12-02 13:25:01 INFO REASON [sum_arb_5m] Not betting: Up 53.0c + Down 48.0c + fees = 104.49c/share (need ≤ 98.0c for a locked profit of at least 2c).
-2026-12-02 13:25:31 INFO REASON [trend_volume_15m] Not betting: Only bets with 270-720s left; 269s left now.
-2026-12-02 13:25:49 INFO HEARTBEAT pid=2342 cycles=5365 spot=1666.025 open_bets=1 fills=16 spot_ok=5365 spot_fail=0 errors=0
-2026-12-02 13:26:01 INFO REASON [control] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 9 past trades in the 13:00 PT hour net $-8.42.
-2026-12-02 13:26:01 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.18 past the price to beat our way (Down); need at least $0.75 (0.045% of price).
-2026-12-02 13:26:01 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,664.28-$1,675.17); no breakout.
-2026-12-02 13:26:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (239s left). Cash $12.00.
-2026-12-02 13:26:01 INFO AUTO_PICK CHECK scope=6h leader=control | net P&L/bets: control +10.22/6, breakdown +0.00/0, model_lead -6.52/6
-2026-12-02 13:26:01 INFO REASON [auto_pick] Not betting: Current pick control (6h +10.22) isn't betting this round; sitting out: #1 control not betting (edge_small).
-2026-12-02 13:26:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
-2026-12-02 13:26:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Down 5.00 sh at 52c (model 55%, best ask 53c, edge 3.1c, no fee). Fills only if takers sell below 52c.
 2026-12-02 13:26:04 INFO REASON [maker_control] Not betting: Resting Down bid for 5.00 sh at 52c (0.00 sh traded through so far); model 55%.
 2026-12-02 13:26:29 INFO REASON [maker_control] Not betting: Cancelled resting Down bid at 52c: model now 48%, edge -3.7c (need 0c).
 2026-12-02 13:26:41 INFO REASON [maker_control] Not betting: Already placed 3 orders this window.
@@ -398,3 +267,134 @@
 2026-12-02 14:06:52 INFO REASON [max_profit] Not betting: Kelly wanted 11% of $12.00, which is too small for a 5-share bet at 58c under the 25% / floor caps.
 2026-12-02 14:06:54 INFO PAPER FILL [model_lead] 5m W003913 Down $2.45 = 5.00 sh @ 0.49 (fee $0.087) 186s left
 2026-12-02 14:06:54 INFO REASON [model_lead] Buying $2.45 of Down: I put Down at 58%, price+fee is 50.7c, edge 7.2c. (rounded $2.00 up to $2.45 for the 5-share minimum)
+2026-12-02 14:07:10 INFO REASON [maker_control] Not betting: Cancelled resting Down bid at 53c: model now 46%, edge -7.3c (need 0c).
+2026-12-02 14:07:30 INFO HEARTBEAT pid=2342 cycles=6615 spot=1660.165 open_bets=2 fills=25 spot_ok=6615 spot_fail=0 errors=0
+2026-12-02 14:07:50 INFO REASON [maker_control] Not betting: Already placed 3 orders this window.
+2026-12-02 14:08:28 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 92s left now.
+2026-12-02 14:08:30 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 90s left now.
+2026-12-02 14:08:30 INFO REASON [late_lead] Not betting: Down at 90c: my estimate 75% beats price+fee by only -15.0c (need 3c).
+2026-12-02 14:08:33 INFO REASON [late_lead] Not betting: Lead gate: ETH is $+0.71 past the price to beat our way (Down); need at least $0.75 (0.045% of price).
+2026-12-02 14:08:33 INFO HEARTBEAT pid=2342 cycles=6646 spot=1660.31 open_bets=2 fills=25 spot_ok=6646 spot_fail=0 errors=0
+2026-12-02 14:08:38 INFO REASON [late_lead] Not betting: Down costs 96c, outside this variant's 0.05-0.95 price range.
+2026-12-02 14:08:56 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-12-02 14:08:56 INFO REASON [late_lead] Not betting: Nobody is selling Down right now.
+2026-12-02 14:09:00 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 60s left.
+2026-12-02 14:09:34 INFO HEARTBEAT pid=2342 cycles=6677 spot=1659.0925000000002 open_bets=2 fills=25 spot_ok=6677 spot_fail=0 errors=0
+2026-12-02 14:10:00 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
+2026-12-02 14:10:01 INFO TREND 5m window=1796249400 spot=1658.7050 ptb=1659.2189 60m -0.49% (z -0.7), 15m +0.30% (z +0.8), structure down (HH1 HL1 LH2 LL2), 5m -0.05%, spike 0.7x (2up/3dn of last 5 candles), vol up/down 0.58x, chop-eff 0.12, ann vol 70%, range 1646.06-1661.93 breakout vol up 0.0x / down 0.0x
+2026-12-02 14:10:01 INFO REASON [sum_arb_5m] Not betting: Up 42.0c + Down 62.0c + fees = 107.35c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-12-02 14:10:12 INFO RESOLVED [control] W003912 Down outcome=Down WON pnl=$+3.37 variant_total=$-19.74
+2026-12-02 14:10:12 INFO RESOLVED [model_lead] W003913 Down outcome=Down WON pnl=$+2.46 variant_total=$+1.30
+2026-12-02 14:10:30 INFO REASON [trend_volume_15m] Not betting: Only bets with 270-720s left; 270s left now.
+2026-12-02 14:10:34 INFO HEARTBEAT pid=2342 cycles=6707 spot=1658.755 open_bets=0 fills=25 spot_ok=6707 spot_fail=0 errors=0
+2026-12-02 14:11:00 INFO REASON [control] Not betting: Up at 71c: my estimate 62% beats price+fee by only -10.3c (need 3c).
+2026-12-02 14:11:00 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.73 past the price to beat our way (Up); need at least $0.75 (0.045% of price).
+2026-12-02 14:11:00 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,646.06-$1,661.93); no breakout.
+2026-12-02 14:11:00 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (240s left). Cash $12.00.
+2026-12-02 14:11:00 INFO REASON [auto_pick] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 14:00 PT hour net $-7.85.
+2026-12-02 14:11:00 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
+2026-12-02 14:11:00 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Up 5.00 sh at 59c (model 62%, best ask 71c, edge 3.2c, no fee). Fills only if takers sell below 59c.
+2026-12-02 14:11:03 INFO REASON [maker_control] Not betting: Resting Up bid for 5.00 sh at 59c (0.00 sh traded through so far); model 62%.
+2026-12-02 14:11:08 INFO REASON [model_lead] Not betting: Up at 70c: my estimate 65% beats price+fee by only -6.4c (need 4c).
+2026-12-02 14:11:36 INFO HEARTBEAT pid=2342 cycles=6738 spot=1659.8600000000001 open_bets=0 fills=25 spot_ok=6738 spot_fail=0 errors=0
+2026-12-02 14:12:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 180s left now.
+2026-12-02 14:12:04 INFO REASON [sum_arb_15m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-12-02 14:12:36 INFO HEARTBEAT pid=2342 cycles=6768 spot=1661.075 open_bets=0 fills=25 spot_ok=6768 spot_fail=0 errors=0
+2026-12-02 14:12:45 INFO REASON [control] Not betting: Up costs 97c, outside this variant's 0.05-0.95 price range.
+2026-12-02 14:13:20 INFO REASON [control] Not betting: Nobody is selling Up right now.
+2026-12-02 14:13:20 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-12-02 14:13:28 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 92s left now.
+2026-12-02 14:13:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 90s left now.
+2026-12-02 14:13:31 INFO REASON [late_lead] Not betting: Nobody is selling Up right now.
+2026-12-02 14:13:38 INFO HEARTBEAT pid=2342 cycles=6799 spot=1661.81 open_bets=0 fills=25 spot_ok=6799 spot_fail=0 errors=0
+2026-12-02 14:14:30 INFO REASON [control] Not betting: Only bets with 30-240s left; 30s left now.
+2026-12-02 14:14:30 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 30s left.
+2026-12-02 14:14:38 INFO HEARTBEAT pid=2342 cycles=6829 spot=1661.4499999999998 open_bets=0 fills=25 spot_ok=6829 spot_fail=0 errors=0
+2026-12-02 14:14:58 INFO REASON [hourly_ride_down] Not betting: Only bets with 1800-2700s left; 2702s left now.
+2026-12-02 14:15:00 INFO REASON [most 15m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 180 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
+2026-12-02 14:15:00 INFO TREND 15m window=1796249700 spot=1661.6150 ptb=1661.6736 3h -0.62% (z -0.7), 15m +0.35% (z +1.3), structure down (HH1 HL1 LH2 LL2), 5m +0.16%, spike 0.5x (4up/1dn of last 5 candles), vol up/down 0.67x, chop-eff 0.07, ann vol 49%, range 1646.06-1661.93 breakout vol up 0.3x / down 0.0x
+2026-12-02 14:15:00 INFO REASON [price_lag_15m] Not betting: Down at 51c: model 50% minus price+fee leaves -2.3c (need 5c after the fee and a safety buffer).
+2026-12-02 14:15:00 INFO REASON [sum_arb_15m] Not betting: Up 52.0c + Down 51.0c + fees = 106.50c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-12-02 14:15:00 INFO REASON [hourly_ride_down] Not betting: This variant only bets Down; the signal says Up.
+2026-12-02 14:15:00 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
+2026-12-02 14:15:01 INFO TREND 5m window=1796249700 spot=1661.6150 ptb=1661.6736 60m -0.30% (z -0.4), 15m +0.35% (z +0.9), structure mixed (HH2 HL1 LH1 LL2), 5m +0.16%, spike 0.4x (4up/1dn of last 5 candles), vol up/down 0.54x, chop-eff 0.07, ann vol 71%, range 1646.06-1661.93 breakout vol up 0.3x / down 0.0x
+2026-12-02 14:15:01 INFO REASON [sum_arb_5m] Not betting: Up 53.0c + Down 50.0c + fees = 106.49c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-12-02 14:15:38 INFO HEARTBEAT pid=2342 cycles=6859 spot=1661.4025000000001 open_bets=0 fills=25 spot_ok=6859 spot_fail=0 errors=0
+2026-12-02 14:16:01 INFO REASON [control] Not betting: Down at 52c: my estimate 52% beats price+fee by only -1.4c (need 3c).
+2026-12-02 14:16:01 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.14 past the price to beat our way (Down); need at least $0.75 (0.045% of price).
+2026-12-02 14:16:01 INFO REASON [breakdown] Not betting: Broke above the 30-min high $1,661.93 but volume only 0.3x normal (need 2.0x).
+2026-12-02 14:16:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (240s left). Cash $12.00.
+2026-12-02 14:16:01 INFO REASON [auto_pick] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 14:00 PT hour net $-7.85.
+2026-12-02 14:16:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
+2026-12-02 14:16:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Down 5.00 sh at 49c (model 52%, best ask 52c, edge 3.3c, no fee). Fills only if takers sell below 49c.
+2026-12-02 14:16:03 INFO REASON [maker_control] Not betting: Resting Down bid for 5.00 sh at 49c (0.00 sh traded through so far); model 51%.
+2026-12-02 14:16:07 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,646.06-$1,662.33); no breakout.
+2026-12-02 14:16:21 INFO PAPER FILL [control] 5m W003914 Down $4.81 = 11.18 sh @ 0.43 (fee $0.192) 220s left
+2026-12-02 14:16:21 INFO REASON [control] Buying $4.81 of Down: I put Down at 52%, price+fee is 44.7c, edge 7.8c.
+2026-12-02 14:16:21 INFO REASON [max_profit] Not betting: Kelly wanted 7% of $12.00, which is too small for a 5-share bet at 43c under the 25% / floor caps.
+2026-12-02 14:16:25 INFO REASON [maker_control] Not betting: Cancelled resting Down bid at 49c: model now 50%, edge 1.0c (need 0c).
+2026-12-02 14:16:39 INFO HEARTBEAT pid=2342 cycles=6889 spot=1661.7350000000001 open_bets=1 fills=26 spot_ok=6889 spot_fail=0 errors=0
+2026-12-02 14:16:48 INFO REASON [price_lag_15m] Not betting: Down is 6.2c cheap vs the model (48% vs 40c + fee), but spot has only moved $0.155 in the last 8s (need a $0.500 jump the same way as this bet). Logged as a stale edge, not a trade.
+2026-12-02 14:17:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 180s left now.
+2026-12-02 14:17:05 INFO REASON [maker_control] Not betting: Already placed 3 orders this window.
+2026-12-02 14:17:39 INFO HEARTBEAT pid=2342 cycles=6919 spot=1661.2775 open_bets=1 fills=26 spot_ok=6919 spot_fail=0 errors=0
+2026-12-02 14:18:00 INFO REASON [trend_volume_15m] Not betting: Choppy: price went back and forth (straightness 0.10, need 0.15).
+2026-12-02 14:18:29 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 92s left now.
+2026-12-02 14:18:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 90s left now.
+2026-12-02 14:18:31 INFO REASON [late_lead] Not betting: Lead gate: ETH is $+0.44 past the price to beat our way (Down); need at least $0.75 (0.045% of price).
+2026-12-02 14:18:41 INFO HEARTBEAT pid=2342 cycles=6950 spot=1661.53 open_bets=1 fills=26 spot_ok=6950 spot_fail=0 errors=0
+2026-12-02 14:19:01 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 60s left.
+2026-12-02 14:19:31 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-12-02 14:19:43 INFO HEARTBEAT pid=2342 cycles=6981 spot=1662.0025 open_bets=1 fills=26 spot_ok=6981 spot_fail=0 errors=0
+2026-12-02 14:20:00 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
+2026-12-02 14:20:01 INFO TREND 5m window=1796250000 spot=1662.0650 ptb=1661.9146 60m -0.22% (z -0.3), 15m +0.09% (z +0.2), structure mixed (HH2 HL2 LH1 LL1), 5m -0.02%, spike 0.1x (1up/4dn of last 5 candles), vol up/down 0.64x, chop-eff 0.05, ann vol 70%, range 1651.36-1662.48 breakout vol up 0.0x / down 0.0x
+2026-12-02 14:20:01 INFO REASON [sum_arb_5m] Not betting: Up 52.0c + Down 51.0c + fees = 106.50c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-12-02 14:20:43 INFO HEARTBEAT pid=2342 cycles=7011 spot=1662.165 open_bets=1 fills=26 spot_ok=7011 spot_fail=0 errors=0
+2026-12-02 14:21:01 INFO REASON [control] Not betting: Down at 53c: my estimate 51% beats price+fee by only -4.1c (need 3c).
+2026-12-02 14:21:01 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.04 past the price to beat our way (Down); need at least $0.75 (0.045% of price).
+2026-12-02 14:21:01 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,652.46-$1,662.48); no breakout.
+2026-12-02 14:21:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (240s left). Cash $12.00.
+2026-12-02 14:21:01 INFO REASON [auto_pick] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 14:00 PT hour net $-7.85.
+2026-12-02 14:21:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
+2026-12-02 14:21:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Down 5.00 sh at 47c (model 51%, best ask 53c, edge 3.7c, no fee). Fills only if takers sell below 47c.
+2026-12-02 14:21:03 INFO REASON [maker_control] Not betting: Resting Down bid for 5.00 sh at 47c (0.00 sh traded through so far); model 50%.
+2026-12-02 14:21:05 INFO REASON [maker_control] Not betting: Cancelled resting Down bid at 47c: model now 49%, edge 2.4c (need 0c).
+2026-12-02 14:21:43 INFO HEARTBEAT pid=2342 cycles=7041 spot=1662.34 open_bets=1 fills=26 spot_ok=7041 spot_fail=0 errors=0
+2026-12-02 14:22:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 180s left now.
+2026-12-02 14:22:12 INFO RESOLVED [control] W003914 Down outcome=Up LOST pnl=$-5.00 variant_total=$-24.74
+2026-12-02 14:22:25 INFO REASON [control] Not betting: $1.00 only buys 1.92 shares of Up at 52c; Polymarket's minimum is 5.
+2026-12-02 14:22:43 INFO HEARTBEAT pid=2342 cycles=7071 spot=1662.13 open_bets=0 fills=26 spot_ok=7071 spot_fail=0 errors=0
+2026-12-02 14:23:11 INFO PAPER FILL [control] 5m W003915 Up $4.78 = 14.47 sh @ 0.33 (fee $0.224) 110s left
+2026-12-02 14:23:11 INFO REASON [control] Buying $4.78 of Up: I put Up at 56%, price+fee is 34.5c, edge 21.4c.
+2026-12-02 14:23:11 INFO REASON [max_profit] Not betting: Kelly wanted 16% of $12.00, which is too small for a 5-share bet at 33c under the 25% / floor caps.
+2026-12-02 14:23:23 INFO REASON [maker_control] Not betting: Already placed 3 orders this window.
+2026-12-02 14:23:29 INFO REASON [late_lead] Not betting: Only bets with 30-90s left; 92s left now.
+2026-12-02 14:23:31 INFO REASON [breakdown] Not betting: Only bets with 90-240s left; 90s left now.
+2026-12-02 14:23:31 INFO REASON [late_lead] Not betting: Lead gate: ETH is $+0.68 past the price to beat our way (Down); need at least $0.75 (0.045% of price).
+2026-12-02 14:23:33 INFO REASON [late_lead] Not betting: Down at 94c: my estimate 75% beats price+fee by only -18.9c (need 3c).
+2026-12-02 14:23:35 INFO REASON [late_lead] Not betting: Down costs 97c, outside this variant's 0.05-0.95 price range.
+2026-12-02 14:23:45 INFO HEARTBEAT pid=2342 cycles=7102 spot=1660.8375 open_bets=1 fills=27 spot_ok=7102 spot_fail=0 errors=0
+2026-12-02 14:23:47 INFO REASON [sum_arb_5m] Not betting: Need a best ask on both Up and Down to check a sum-of-asks lock.
+2026-12-02 14:23:47 INFO REASON [late_lead] Not betting: Nobody is selling Down right now.
+2026-12-02 14:24:01 INFO REASON [maker_control] Not betting: New resting orders only with 60s+ left; 60s left.
+2026-12-02 14:24:47 INFO HEARTBEAT pid=2342 cycles=7133 spot=1660.305 open_bets=1 fills=27 spot_ok=7133 spot_fail=0 errors=0
+2026-12-02 14:25:00 INFO REASON [most 5m] Skipping: Tweak 1 SKIP_FIRST_MINUTE is on and this window is in its first 60 seconds. price_lag / sum_arb still run — a lag edge is most useful early.
+2026-12-02 14:25:01 INFO TREND 5m window=1796250300 spot=1659.6500 ptb=1660.2504 60m -0.38% (z -0.5), 15m +0.02% (z +0.0), structure mixed (HH2 HL2 LH1 LL1), 5m -0.12%, spike 0.3x (2up/3dn of last 5 candles), vol up/down 0.65x, chop-eff 0.09, ann vol 71%, range 1652.46-1662.84 breakout vol up 0.0x / down 0.0x
+2026-12-02 14:25:01 INFO REASON [sum_arb_5m] Not betting: Up 59.0c + Down 43.0c + fees = 105.41c/share (need ≤ 98.0c for a locked profit of at least 2c).
+2026-12-02 14:25:31 INFO REASON [trend_volume_15m] Not betting: Only bets with 270-720s left; 270s left now.
+2026-12-02 14:25:47 INFO HEARTBEAT pid=2342 cycles=7163 spot=1660.7125 open_bets=1 fills=27 spot_ok=7163 spot_fail=0 errors=0
+2026-12-02 14:26:01 INFO REASON [control] Not betting: Up at 68c: my estimate 60% beats price+fee by only -9.7c (need 3c).
+2026-12-02 14:26:01 INFO REASON [model_lead] Not betting: Lead gate: ETH is $+0.59 past the price to beat our way (Up); need at least $0.75 (0.045% of price).
+2026-12-02 14:26:01 INFO REASON [breakdown] Not betting: Price is inside its 30-min range ($1,652.46-$1,662.84); no breakout.
+2026-12-02 14:26:01 INFO REASON [max_profit] Not betting: No source strategy has a clear entry in this 5m window (240s left). Cash $12.00.
+2026-12-02 14:26:01 INFO REASON [auto_pick] Not betting: Tweak 2 HOUR_FILTER: hour_filter: 8 past trades in the 14:00 PT hour net $-7.85.
+2026-12-02 14:26:01 INFO REASON [bankroll_20] Not betting: Bankroll busted at 2026-11-23 12:11:39 PT: $0.07 left, not enough for a minimum bet. Sitting out.
+2026-12-02 14:26:01 INFO REASON [maker_control] Not betting: Placed a paper resting bid: Up 5.00 sh at 56c (model 60%, best ask 68c, edge 3.8c, no fee). Fills only if takers sell below 56c.
+2026-12-02 14:26:03 INFO REASON [maker_control] Not betting: Resting Up bid for 5.00 sh at 56c (0.00 sh traded through so far); model 60%.
+2026-12-02 14:26:12 INFO RESOLVED [control] W003915 Up outcome=Down LOST pnl=$-5.00 variant_total=$-29.73
+2026-12-02 14:26:15 INFO PAPER FILL [control] 5m W003916 Up $4.00 = 8.33 sh @ 0.48 (fee $0.146) 226s left
+2026-12-02 14:26:15 INFO REASON [control] Buying $4.00 of Up: I put Up at 57%, price+fee is 49.7c, edge 6.9c.
+2026-12-02 14:26:15 INFO REASON [max_profit] Not betting: Kelly wanted 7% of $12.00, which is too small for a 5-share bet at 48c under the 25% / floor caps.
+2026-12-02 14:26:19 INFO REASON [maker_control] Not betting: Cancelled resting Up bid at 56c: model now 51%, edge -4.8c (need 0c).
+2026-12-02 14:26:47 INFO HEARTBEAT pid=2342 cycles=7193 spot=1660.335 open_bets=1 fills=28 spot_ok=7193 spot_fail=0 errors=0
+2026-12-02 14:27:01 INFO REASON [model_lead] Not betting: Only bets with 180-240s left; 180s left now.
